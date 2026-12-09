@@ -1,0 +1,15 @@
+/* MasaBaşı destek ve politika sayfaları, portfolyonun mevcut yasal sayfa sistemini kullanır. */
+.masabasi-page .legal-document a,
+.masabasi-page .site-footer a { overflow-wrap: anywhere; }
+.masabasi-page .app-actions { margin-top: 24px; flex-wrap: wrap; }
+.masabasi-page .app-actions .btn-secondary { color: var(--text); }
+.masabasi-page .app-actions .btn-secondary:hover { color: var(--on-accent); }
+.masabasi-page .main-nav [aria-current="page"] { color: var(--accent); }
+.masabasi-page .legal-lang { margin-top: 12px; }
+.masabasi-page a:focus-visible,
+.masabasi-page button:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+@media (max-width: 640px) {
+  .masabasi-page .legal-document { padding: 0; }
+  .masabasi-page .legal-page { padding-top: 48px; }
+  .masabasi-page .app-actions .btn { width: 100%; }
+}
